@@ -3,9 +3,9 @@
 //  The Seer — privately reveals one player's team alignment.
 // ============================================================
 
-import { ActionOutcome, PlayerStatus } from '../../types/enums.js';
-import type { ActionResult, IRole } from '../../types/interfaces.js';
-import type { GameSession } from '../GameSession.js';
+import { ActionOutcome, PlayerStatus } from '../../types/enums';
+import type { ActionResult, IRole } from '../../types/interfaces';
+import type { GameSession } from '../GameSession';
 
 export class SeerRole implements IRole {
   readonly id = 'seer';

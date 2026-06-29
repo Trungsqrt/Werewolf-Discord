@@ -4,7 +4,7 @@
 //  Adjust role counts here without touching engine logic.
 // ============================================================
 
-import type { GameTemplateConfig, RoleComposition } from '../types/interfaces.js';
+import type { GameTemplateConfig, RoleComposition } from '../types/interfaces';
 
 /**
  * Role ID reference:

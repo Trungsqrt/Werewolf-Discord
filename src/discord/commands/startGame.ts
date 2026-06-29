@@ -9,10 +9,10 @@ import {
   SlashCommandBuilder,
   type TextChannel,
 } from 'discord.js';
-import { GameSessionManager } from '../GameSessionManager.js';
-import { DiscordAdapter } from '../DiscordAdapter.js';
-import { renderLobbyEmbed } from '../renderers/embedRenderers.js';
-import { buildLobbyActionRow } from '../components/lobbyComponents.js';
+import { GameSessionManager } from '../GameSessionManager';
+import { DiscordAdapter } from '../DiscordAdapter';
+import { renderLobbyEmbed } from '../renderers/embedRenderers';
+import { buildLobbyActionRow } from '../components/lobbyComponents';
 
 export const data = new SlashCommandBuilder()
   .setName('werewolf')

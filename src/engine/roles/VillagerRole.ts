@@ -3,9 +3,9 @@
 //  Plain Villager — no night action, no special abilities.
 // ============================================================
 
-import { ActionOutcome } from '../../types/enums.js';
-import type { ActionResult, IRole } from '../../types/interfaces.js';
-import type { GameSession } from '../GameSession.js';
+import { ActionOutcome } from '../../types/enums';
+import type { ActionResult, IRole } from '../../types/interfaces';
+import type { GameSession } from '../GameSession';
 
 export class VillagerRole implements IRole {
   readonly id = 'villager';

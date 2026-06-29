@@ -10,7 +10,7 @@ import {
   GamePhase,
   PlayerStatus,
   WinCondition,
-} from '../types/enums.js';
+} from '../types/enums';
 import type {
   ActionIntent,
   GameTemplateConfig,
@@ -20,10 +20,10 @@ import type {
   PlayerState,
   VoteRecord,
   VoteResult,
-} from '../types/interfaces.js';
-import { GAME_TEMPLATE_CONFIG } from '../config/gameTemplates.js';
-import { NightResolver } from './NightResolver.js';
-import { RoleRegistry } from './RoleRegistry.js';
+} from '../types/interfaces';
+import { GAME_TEMPLATE_CONFIG } from '../config/gameTemplates';
+import { NightResolver } from './NightResolver';
+import { RoleRegistry } from './RoleRegistry';
 
 // ─────────────────────────────────────────────────────────────
 //  Types
@@ -104,9 +104,9 @@ export class GameSession extends EventEmitter {
     this._roleRegistry = new RoleRegistry();
     this._discordPort = opts.discordPort ?? null;
     this._timers = {
-      night: opts.timers?.night ?? Number(process.env['NIGHT_PHASE_DURATION_MS']) || 60_000,
-      day:   opts.timers?.day   ?? Number(process.env['DAY_PHASE_DURATION_MS'])   || 180_000,
-      vote:  opts.timers?.vote  ?? Number(process.env['VOTE_PHASE_DURATION_MS'])  || 60_000,
+      night: opts.timers?.night ?? (Number(process.env['NIGHT_PHASE_DURATION_MS']) || 60_000),
+      day: opts.timers?.day ?? (Number(process.env['DAY_PHASE_DURATION_MS']) || 180_000),
+      vote: opts.timers?.vote ?? (Number(process.env['VOTE_PHASE_DURATION_MS']) || 60_000),
     };
   }
 
@@ -115,7 +115,7 @@ export class GameSession extends EventEmitter {
   // ─────────────────────────────────────────────────────────
 
   get phase(): GamePhase { return this._phase; }
-  get round(): number    { return this._round; }
+  get round(): number { return this._round; }
 
   /** Returns a read-only snapshot of all players. */
   get players(): ReadonlyMap<string, PlayerState> { return this._players; }

@@ -1,5 +1,5 @@
 // ============================================================
 //  src/config/index.ts  —  Config barrel
 // ============================================================
-export * from './assets.js';
-export * from './gameTemplates.js';
+export * from './assets';
+export * from './gameTemplates';

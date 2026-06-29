@@ -3,13 +3,13 @@
 //  Priority-based, race-condition-free night action processor.
 // ============================================================
 
-import { ActionOutcome } from '../types/enums.js';
+import { ActionOutcome } from '../types/enums';
 import type {
   ActionIntent,
   ActionResult,
   NightResolutionSummary,
-} from '../types/interfaces.js';
-import type { GameSession } from './GameSession.js';
+} from '../types/interfaces';
+import type { GameSession } from './GameSession';
 
 /**
  * Stateless utility class that resolves a queued list of night

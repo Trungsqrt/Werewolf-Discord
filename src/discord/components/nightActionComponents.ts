@@ -10,7 +10,7 @@ import {
   StringSelectMenuOptionBuilder,
   type Snowflake,
 } from 'discord.js';
-import type { PlayerState } from '../../types/interfaces.js';
+import type { PlayerState } from '../../types/interfaces';
 
 // ─────────────────────────────────────────────────────────────
 //  Shared helper

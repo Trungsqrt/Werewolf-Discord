@@ -8,9 +8,9 @@ import {
   EmbedBuilder,
   type APIEmbedField,
 } from 'discord.js';
-import { WinCondition } from '../../types/enums.js';
-import type { NightResolutionSummary, PlayerState } from '../../types/interfaces.js';
-import { AssetManager } from '../../config/assets.js';
+import { WinCondition } from '../../types/enums';
+import type { NightResolutionSummary, PlayerState } from '../../types/interfaces';
+import { AssetManager } from '../../config/assets';
 
 // ─────────────────────────────────────────────────────────────
 //  Lobby Embed
@@ -91,7 +91,7 @@ export function renderNightResolutionEmbed(
   summary: NightResolutionSummary,
 ): EmbedBuilder {
   const hasDeath = summary.deaths.length > 0;
-  const hasSave  = summary.saves.length > 0;
+  const hasSave = summary.saves.length > 0;
 
   const deathField: APIEmbedField = {
     name: '☠️  Fallen this night',

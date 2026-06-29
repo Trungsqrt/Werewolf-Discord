@@ -3,9 +3,9 @@
 //  The Werewolf — kills one villager per night.
 // ============================================================
 
-import { ActionOutcome, PlayerStatus } from '../../types/enums.js';
-import type { ActionResult, IRole } from '../../types/interfaces.js';
-import type { GameSession } from '../GameSession.js';
+import { ActionOutcome, PlayerStatus } from '../../types/enums';
+import type { ActionResult, IRole } from '../../types/interfaces';
+import type { GameSession } from '../GameSession';
 
 export class WolfRole implements IRole {
   readonly id = 'wolf';

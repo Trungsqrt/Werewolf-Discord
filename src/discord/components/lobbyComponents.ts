@@ -11,7 +11,7 @@ import {
 
 /** Custom IDs used in the interaction handler to identify buttons. */
 export const LOBBY_BUTTON_IDS = {
-  JOIN:  'lobby_join',
+  JOIN: 'lobby_join',
   LEAVE: 'lobby_leave',
   START: 'lobby_start',
 } as const;

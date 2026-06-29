@@ -4,10 +4,10 @@
 // ============================================================
 
 import { type ButtonInteraction } from 'discord.js';
-import { LOBBY_BUTTON_IDS } from '../components/lobbyComponents.js';
-import { GameSessionManager } from '../GameSessionManager.js';
-import { renderLobbyEmbed } from '../renderers/embedRenderers.js';
-import { buildLobbyActionRow } from '../components/lobbyComponents.js';
+import { LOBBY_BUTTON_IDS } from '../components/lobbyComponents';
+import { GameSessionManager } from '../GameSessionManager';
+import { renderLobbyEmbed } from '../renderers/embedRenderers';
+import { buildLobbyActionRow } from '../components/lobbyComponents';
 
 export async function handleButtonInteraction(
   interaction: ButtonInteraction,

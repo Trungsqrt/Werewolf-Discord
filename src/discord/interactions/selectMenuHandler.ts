@@ -4,15 +4,15 @@
 // ============================================================
 
 import { type StringSelectMenuInteraction } from 'discord.js';
-import { GamePhase } from '../../types/enums.js';
-import { GameSessionManager } from '../GameSessionManager.js';
+import { GamePhase } from '../../types/enums';
+import { GameSessionManager } from '../GameSessionManager';
 import {
   WOLF_TARGET_SELECT_ID,
   SEER_TARGET_SELECT_ID,
   GUARD_TARGET_SELECT_ID,
   WITCH_ACTION_SELECT_ID,
   VOTE_SELECT_ID,
-} from '../components/nightActionComponents.js';
+} from '../components/nightActionComponents';
 
 export async function handleSelectMenuInteraction(
   interaction: StringSelectMenuInteraction,

@@ -2,3 +2,6 @@ node_modules/
 dist/
 .env
 *.js.map
+.prettierrc
+.prettierignore
+walkthrough.md

@@ -10,9 +10,9 @@ import {
   Events,
   type Interaction,
 } from 'discord.js';
-import { handleButtonInteraction } from './discord/interactions/buttonHandler.js';
-import { handleSelectMenuInteraction } from './discord/interactions/selectMenuHandler.js';
-import * as startGameCommand from './discord/commands/startGame.js';
+import { handleButtonInteraction } from './discord/interactions/buttonHandler';
+import { handleSelectMenuInteraction } from './discord/interactions/selectMenuHandler';
+import * as startGameCommand from './discord/commands/startGame';
 
 // ─────────────────────────────────────────────────────────────
 //  Client bootstrap

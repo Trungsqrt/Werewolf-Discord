@@ -4,9 +4,9 @@
 //  (Triggered reactively, not during the normal night queue.)
 // ============================================================
 
-import { ActionOutcome, PlayerStatus } from '../../types/enums.js';
-import type { ActionResult, IRole } from '../../types/interfaces.js';
-import type { GameSession } from '../GameSession.js';
+import { ActionOutcome, PlayerStatus } from '../../types/enums';
+import type { ActionResult, IRole } from '../../types/interfaces';
+import type { GameSession } from '../GameSession';
 
 export class HunterRole implements IRole {
   readonly id = 'hunter';

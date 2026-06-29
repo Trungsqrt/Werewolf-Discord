@@ -10,9 +10,9 @@ import {
   EmbedBuilder,
   type ThreadChannel,
 } from 'discord.js';
-import type { PlayerState } from '../types/interfaces.js';
-import { AssetManager } from '../config/assets.js';
-import { buildWolfTargetMenu } from './components/nightActionComponents.js';
+import type { PlayerState } from '../types/interfaces';
+import { AssetManager } from '../config/assets';
+import { buildWolfTargetMenu } from './components/nightActionComponents';
 
 export class WolfThreadManager {
   private _thread: ThreadChannel | null = null;

@@ -10,16 +10,16 @@ import {
   EmbedBuilder,
   type Snowflake,
 } from 'discord.js';
-import { GamePhase, WinCondition } from '../types/enums.js';
-import type { IDiscordPort, NightResolutionSummary } from '../types/interfaces.js';
-import { AssetManager } from '../config/assets.js';
-import { renderNightResolutionEmbed, renderVictoryEmbed } from './renderers/embedRenderers.js';
+import { GamePhase, WinCondition } from '../types/enums';
+import type { IDiscordPort, NightResolutionSummary } from '../types/interfaces';
+import { AssetManager } from '../config/assets';
+import { renderNightResolutionEmbed, renderVictoryEmbed } from './renderers/embedRenderers';
 
 export class DiscordAdapter implements IDiscordPort {
   constructor(
     private readonly client: Client,
     private readonly gameChannelId: Snowflake,
-  ) {}
+  ) { }
 
   private get channel(): TextChannel {
     const ch = this.client.channels.cache.get(this.gameChannelId);
@@ -39,8 +39,8 @@ export class DiscordAdapter implements IDiscordPort {
   async onPhaseChanged(_guildId: string, newPhase: GamePhase): Promise<void> {
     const bannerMap: Partial<Record<GamePhase, string>> = {
       [GamePhase.NIGHT]: AssetManager.get('BANNER_NIGHT'),
-      [GamePhase.DAY]:   AssetManager.get('BANNER_DAY'),
-      [GamePhase.VOTE]:  AssetManager.get('BANNER_VOTE'),
+      [GamePhase.DAY]: AssetManager.get('BANNER_DAY'),
+      [GamePhase.VOTE]: AssetManager.get('BANNER_VOTE'),
       [GamePhase.LOBBY]: AssetManager.get('BANNER_LOBBY'),
     };
 

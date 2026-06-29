@@ -5,13 +5,13 @@
 // ============================================================
 
 import type { Snowflake } from 'discord.js';
-import { GameSession, type GameSessionOptions } from '../engine/GameSession.js';
+import { GameSession, type GameSessionOptions } from '../engine/GameSession';
 
 export class GameSessionManager {
   private static _instance: GameSessionManager;
   private readonly _sessions: Map<Snowflake, GameSession> = new Map();
 
-  private constructor() {}
+  private constructor() { }
 
   static getInstance(): GameSessionManager {
     if (!GameSessionManager._instance) {

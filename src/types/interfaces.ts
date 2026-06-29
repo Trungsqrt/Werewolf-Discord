@@ -4,10 +4,10 @@
 //  The game core has ZERO discord.js imports — pure logic.
 // ============================================================
 
-import type { ActionOutcome, GamePhase, PlayerStatus, Team, WinCondition } from './enums.js';
+import type { ActionOutcome, GamePhase, PlayerStatus, Team, WinCondition } from './enums';
 
 // ── Forward reference (avoids circular import via type-only) ─
-import type { GameSession } from '../engine/GameSession.js';
+import type { GameSession } from '../engine/GameSession';
 
 // ─────────────────────────────────────────────────────────────
 //  PlayerState

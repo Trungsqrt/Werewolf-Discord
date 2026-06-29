@@ -4,13 +4,13 @@
 //  Register every concrete role class here.
 // ============================================================
 
-import type { IRole } from '../types/interfaces.js';
-import { WolfRole }     from './roles/WolfRole.js';
-import { SeerRole }     from './roles/SeerRole.js';
-import { GuardRole }    from './roles/GuardRole.js';
-import { WitchRole }    from './roles/WitchRole.js';
-import { HunterRole }   from './roles/HunterRole.js';
-import { VillagerRole } from './roles/VillagerRole.js';
+import type { IRole } from '../types/interfaces';
+import { WolfRole }     from './roles/WolfRole';
+import { SeerRole }     from './roles/SeerRole';
+import { GuardRole }    from './roles/GuardRole';
+import { WitchRole }    from './roles/WitchRole';
+import { HunterRole }   from './roles/HunterRole';
+import { VillagerRole } from './roles/VillagerRole';
 
 export class RoleRegistry {
   private readonly _roles: Map<string, IRole>;
